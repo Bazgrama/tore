@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Магазин аксессуаров для мобильных</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 1.5em;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      display: flex;
+      justify-content: space-around;
+      background: #0056b3;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 0;
+      flex-grow: 1;
+      text-align: center;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: #004080;
+    }
+    main {
+      padding: 15px;
+    }
+    .product {
+      background: white;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+      display: flex;
+      align-items: center;
+    }
+    .product img {
+      width: 80px;
+      height: 80px;
+      border-radius: 8px;
+      object-fit: cover;
+      margin-right: 15px;
+    }
+    .product-info {
+      flex: 1;
+    }
+    .product-name {
+      font-size: 1.1em;
+      margin: 0 0 8px;
+    }
+    .product-price {
+      font-weight: bold;
+      color: #007bff;
+    }
+    .buy-btn {
+      background-color: #28a745;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .buy-btn:hover {
+      background-color: #218838;
+    }
+
+    /* Адаптив для маленьких экранов */
+    @media (max-width: 400px) {
+      .product {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .product img {
+        margin-bottom: 10px;
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>Магазин аксессуаров для мобильных</header>
+
+<nav>
+  <a href="#">Главная</a>
+  <a href="#">Каталог</a>
+  <a href="#">Корзина</a>
+  <a href="#">Контакты</a>
+</nav>
+
+<main>
+  <div class="product">
+    <img src="https://cdn-icons-png.flaticon.com/512/2983/2983984.png" alt="Чехол для телефона" />
+    <div class="product-info">
+      <h2 class="product-name">Чехол для iPhone 12</h2>
+      <p class="product-price">1 200 ₽</p>
+    </div>
+    <button class="buy-btn">Купить</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn-icons-png.flaticon.com/512/888/888857.png" alt="Зарядное устройство" />
+    <div class="product-info">
+      <h2 class="product-name">Быстрое зарядное 20W</h2>
+      <p class="product-price">900 ₽</p>
+    </div>
+    <button class="buy-btn">Купить</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910760.png" alt="Наушники" />
+    <div class="product-info">
+      <h2 class="product-name">Беспроводные наушники</h2>
+      <p class="product-price">3 500 ₽</p>
+    </div>
+    <button class="buy-btn">Купить</button>
+  </div>
+</main>
+
+</body>
+</html>
